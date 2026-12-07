@@ -1,0 +1,7 @@
+{
+    "fps_limit": 120,
+    "vulkan_enabled": true,
+    "auto_update": true,
+    "custom_args": "",
+    "sober_app_id": "org.vinegarhq.Sober"
+}

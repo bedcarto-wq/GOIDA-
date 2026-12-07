@@ -1,0 +1,3 @@
+вот эту команду 
+
+sed -i 's/\r$//' start.sh && bash start.sh

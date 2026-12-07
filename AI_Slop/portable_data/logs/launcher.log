@@ -1,0 +1,2 @@
+2026-12-07 22:35:45,829 - CoreExecutor - INFO - Executing process: bash C:\AI_Slop\portable_data_setup.sh
+2026-12-07 22:35:45,835 - CoreExecutor - ERROR - Command not found: bash
